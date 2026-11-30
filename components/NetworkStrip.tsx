@@ -17,6 +17,12 @@ export function NetworkStrip({ medium }: { medium: "header" | "footer" }) {
             {archive.label}
           </a>
         ))}
+        <a
+          href={`https://nadoo-motorcycle.vercel.app/?utm_source=granturismo-archive&utm_medium=${medium}&utm_campaign=nadoo-motorcycle`}
+          className={linkClass}
+        >
+          나두모터사이클
+        </a>
       </div>
     </div>
   );
